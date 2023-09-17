@@ -1,4 +1,4 @@
-# Tema: Software de Otimização Embarcado 
+# Tema: Software de Otimização Embarcado PrimeOptiLink
 # 1. Problema ou Oportunidade Percebida: 
 Necessidade de automatizar e otimizar o controle de um sistema já existente, melhorando sua performance e auxiliando em suas tarefas.
 #  2. Razão ou Justificativa: 
